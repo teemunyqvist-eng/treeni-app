@@ -1,6 +1,6 @@
 {
-  "version": 77,
-  "updatedAt": "2026-11-29T16:18:25+02:00",
+  "version": 78,
+  "updatedAt": "2026-11-29T16:19:15+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -96,6 +96,10 @@
     "2026-11-28": {
       "title": "Pitkä kevyt 12,5 km – kuria koko matkan",
       "text": "Tehtiin: pitkä kevyt 12,51 km, 1:32, keskivauhti 7:21/km mäkisellä reitillä. Tämä oli juuri sitä mitä pyydettiin: pysyit koko lenkin kevyellä alueella alusta loppuun, ei yhtään karkaamista, eikä loppua kiristetty. Ensimmäisellä kympillä et lähtenyt lentoon, ja viimeiset kilometrit olivat yhtä hallittuja kuin alku – kestävyyspohja kasvaa just näin, saatana. Vauhti jäi suunniteltua 6:45:tä hitaammaksi, ja se on täysin ok: kevyellä lenkillä tuntuma ratkaisee, ei kello. Korjattavaa: muista juoda ja tankata pidemmillä lenkeillä, sillä matkat kasvavat. Huomenna vain kevyt 4 km tai kävely, maanantaina kevyt 6 km aamuvuoron jälkeen. Suunnitelma pysyy."
+    },
+    "2026-11-29": {
+      "title": "Palauttava pysyi kevyenä",
+      "text": "Kevyt palauttava: 5,4 km, 36:33, keskivauhti 6:47/km. Suunnitelmassa oli 4 km, joten teit 1,4 km ylimääräistä. Silti pysyit koko matkan kevyellä alueella, ja se on eilisen 12,5 km pitkän jälkeen just oikein. Eka kilometri 6:13 lähti vähän reippaasti, sen jälkeen tasainen 6:35–7:12. Loppupään hidastuminen on täysin ok, koska jalat ovat vielä eilisestä tukossa. Korjattavaa: kun ohjelmassa lukee 4 km, palauttavalla 4 km riittää. Ylimääräinen matka ei paranna palautumista. Huomenna aamuvuoron jälkeen kevyt 6 km samalla otteella, ja tiistaina säbä."
     }
   },
   "done": {
