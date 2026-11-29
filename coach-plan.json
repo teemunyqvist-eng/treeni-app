@@ -1,6 +1,6 @@
 {
-  "version": 76,
-  "updatedAt": "2026-11-28T10:20:17+02:00",
+  "version": 77,
+  "updatedAt": "2026-11-29T16:18:25+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -396,14 +396,24 @@
         "source": "garmin",
         "id": "g4828556bd6"
       }
+    ],
+    "2026-11-29": [
+      {
+        "type": "run",
+        "km": 5.39,
+        "min": 36.6,
+        "pace": "6:47",
+        "source": "garmin",
+        "id": "g5be3e552f8"
+      }
     ]
   },
   "kmStats": {
     "since": "2026-10-23",
-    "updatedAt": "2026-11-28T10:19:29+02:00",
+    "updatedAt": "2026-11-29T16:18:25+02:00",
     "complete": true,
-    "totalKm": 111.8,
-    "runs": 14,
+    "totalKm": 117.19,
+    "runs": 15,
     "skiKm": 0,
     "skiMin": 0,
     "skis": 0,
@@ -414,8 +424,8 @@
         "longest": 11.01
       },
       "2026-11": {
-        "km": 84.62,
-        "runs": 11,
+        "km": 90.01,
+        "runs": 12,
         "longest": 12.51
       }
     },
@@ -433,26 +443,11 @@
       "2026-11-16": 5.02,
       "2026-11-21": 5.01,
       "2026-11-24": 9.47,
-      "2026-11-28": 12.51
+      "2026-11-28": 12.51,
+      "2026-11-29": 5.39
     }
   },
   "days": [
-    {
-      "date": "2026-11-14",
-      "type": "juoksu",
-      "subtype": "easy",
-      "title": "Kevennysviikko · lyhyt kevyt 4 km (~25–30 min)",
-      "distanceKm": 4,
-      "details": "Aamuvuoron jälkeen tai kun järjestyy: 4 km rauhallisesti, syke 115–138. Ei tarvitse olla tänään – siirrä perjantaille tai jätä kävelyksi.",
-      "cooldown": "5 min kävely + lyhyt venyttely.",
-      "options": [
-        {
-          "label": "Kävely",
-          "details": "30 min kävely lasten kanssa."
-        }
-      ],
-      "note": "Kevennysviikko – lauantai, aamuvuoro ja lapset kotona: joustava."
-    },
     {
       "date": "2026-11-15",
       "type": "juoksu",
