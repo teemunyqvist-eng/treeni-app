@@ -1,6 +1,6 @@
 {
-  "version": 80,
-  "updatedAt": "2026-12-01T22:26:18+02:00",
+  "version": 81,
+  "updatedAt": "2026-12-01T22:28:27+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -100,6 +100,10 @@
     "2026-11-29": {
       "title": "Palauttava pysyi kevyenä",
       "text": "Kevyt palauttava: 5,4 km, 36:33, keskivauhti 6:47/km. Suunnitelmassa oli 4 km, joten teit 1,4 km ylimääräistä. Silti pysyit koko matkan kevyellä alueella, ja se on eilisen 12,5 km pitkän jälkeen just oikein. Eka kilometri 6:13 lähti vähän reippaasti, sen jälkeen tasainen 6:35–7:12. Loppupään hidastuminen on täysin ok, koska jalat ovat vielä eilisestä tukossa. Korjattavaa: kun ohjelmassa lukee 4 km, palauttavalla 4 km riittää. Ylimääräinen matka ei paranna palautumista. Huomenna aamuvuoron jälkeen kevyt 6 km samalla otteella, ja tiistaina säbä."
+    },
+    "2026-12-01": {
+      "title": "Säbä: kova tiistai hoidettu",
+      "text": "Salibandy 67 min, tiistain kova päivä hoidettu täysillä – tämän syksyn kovin säbäilta. Hyvä: annoit kaikkesi, juuri tätä tiistailta haetaan. Korjattavaa: maanantain kevyt 6 km jäi tekemättä – kevyitä kilometrejä ei kuitata säbällä, ne ovat maratonin pohja. Seuraavaksi: keskiviikon kotipiiri kevyesti, ei ylimääräisiä kierroksia. Torstain kevyt 6 km tehdään oikeasti rauhallisesti, ja jos vauhti karkaa liian kovaksi, hidastat heti. Nukkumaan ajoissa, aamuvuoro jatkuu."
     }
   },
   "done": {
