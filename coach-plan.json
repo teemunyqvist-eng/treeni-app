@@ -1,6 +1,6 @@
 {
-  "version": 78,
-  "updatedAt": "2026-11-29T16:19:15+02:00",
+  "version": 79,
+  "updatedAt": "2026-12-01T22:25:40+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -410,11 +410,19 @@
         "source": "garmin",
         "id": "g5be3e552f8"
       }
+    ],
+    "2026-12-01": [
+      {
+        "type": "floorball",
+        "min": 66.8,
+        "source": "garmin",
+        "id": "g87ef35b0fa"
+      }
     ]
   },
   "kmStats": {
     "since": "2026-10-23",
-    "updatedAt": "2026-11-29T16:18:25+02:00",
+    "updatedAt": "2026-12-01T22:25:40+02:00",
     "complete": true,
     "totalKm": 117.19,
     "runs": 15,
@@ -452,46 +460,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-11-15",
-      "type": "juoksu",
-      "subtype": "long",
-      "title": "Kevennysviikko · kevennetty pitkä 8 km ennen iltavuoroa",
-      "distanceKm": 8,
-      "warmup": "5 min reipas kävely + dynaaminen lämmittely.",
-      "details": "Aamulla/aamupäivällä ennen iltavuoroa 14–22: 8 km kevyesti ~6:45/km, syke 115–138.",
-      "cooldown": "5 min kävely + venyttely ~10 min.",
-      "options": [
-        {
-          "label": "Kevennetty",
-          "distanceKm": 6,
-          "details": "6 km kevyesti (~40 min)."
-        }
-      ],
-      "note": "Kevennysviikon pisin – iltavuoropäivänä. Ensi viikosta (16.11.) taas kuormitusviikot; la 21.11. ensimmäinen kuntotesti (5 km)."
-    },
-    {
-      "date": "2026-11-16",
-      "type": "juoksu",
-      "subtype": "easy",
-      "title": "Kevyt 5 km aamuvuoron jälkeen",
-      "distanceKm": 5,
-      "warmup": "5 min kävely + dynaamiset liikkeet.",
-      "details": "Aamuvuoron 06–14 jälkeen: 5 km rauhallisesti ~6:45/km, syke 115–138. Ei kynnystä tänään – lauantain 5 km testi on viikon kova.",
-      "cooldown": "5 min kävely + venyttely.",
-      "options": [
-        {
-          "label": "Kevennetty",
-          "distanceKm": 4,
-          "details": "4 km kevyesti, sama ohje."
-        },
-        {
-          "label": "Kävely",
-          "details": "30–40 min kävely, jos jalat ovat raskaat."
-        }
-      ],
-      "note": "Kuormitusviikko 1/3 ja testiviikko: kynnys siirretty, koska la 21.11. on 5 km testi. Aamuvuoro 06–14."
-    },
     {
       "date": "2026-11-17",
       "type": "koti",
