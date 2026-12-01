@@ -1,6 +1,6 @@
 {
-  "version": 79,
-  "updatedAt": "2026-12-01T22:25:40+02:00",
+  "version": 80,
+  "updatedAt": "2026-12-01T22:26:18+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -422,7 +422,7 @@
   },
   "kmStats": {
     "since": "2026-10-23",
-    "updatedAt": "2026-12-01T22:25:40+02:00",
+    "updatedAt": "2026-12-01T22:26:18+02:00",
     "complete": true,
     "totalKm": 117.19,
     "runs": 15,
