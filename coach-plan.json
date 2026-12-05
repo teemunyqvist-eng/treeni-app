@@ -1,6 +1,6 @@
 {
-  "version": 82,
-  "updatedAt": "2026-12-03T18:28:25+02:00",
+  "version": 83,
+  "updatedAt": "2026-12-05T10:21:55+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -436,14 +436,24 @@
         "source": "garmin",
         "id": "gdf27f5da96"
       }
+    ],
+    "2026-12-05": [
+      {
+        "type": "run",
+        "km": 12.01,
+        "min": 87.2,
+        "pace": "7:16",
+        "source": "garmin",
+        "id": "g79bea8db0b"
+      }
     ]
   },
   "kmStats": {
     "since": "2026-10-23",
-    "updatedAt": "2026-12-03T18:28:25+02:00",
+    "updatedAt": "2026-12-05T10:21:55+02:00",
     "complete": true,
-    "totalKm": 123.2,
-    "runs": 16,
+    "totalKm": 135.21,
+    "runs": 17,
     "skiKm": 0,
     "skiMin": 0,
     "skis": 0,
@@ -459,9 +469,9 @@
         "longest": 12.51
       },
       "2026-12": {
-        "km": 6.01,
-        "runs": 1,
-        "longest": 6.01
+        "km": 18.02,
+        "runs": 2,
+        "longest": 12.01
       }
     },
     "days": {
@@ -480,72 +490,11 @@
       "2026-11-24": 9.47,
       "2026-11-28": 12.51,
       "2026-11-29": 5.39,
-      "2026-12-03": 6.01
+      "2026-12-03": 6.01,
+      "2026-12-05": 12.01
     }
   },
   "days": [
-    {
-      "date": "2026-11-17",
-      "type": "koti",
-      "title": "Kotikuntopiiri ~30 min",
-      "durationMin": 30,
-      "warmup": "5 min: kävely paikallaan, käsien pyöritykset, kyykyt ilman painoa.",
-      "details": "3 kierrosta:\n• Leuanveto 3–5\n• Punnerrus 12–15\n• Käsipainosoutu 10 / puoli\n• Askelkyykky tai step-up 10 / jalka\n• Kuminauha face pull 15\n• Ab wheel 8–10, lyhyt liike\n• Lankku 40 s\nLepo kierrosten välissä 1–2 min.\nJos illalla salibandy, kotipiiri jää väliin tai kevennetään – säbä on päivän kova. Ajoissa nukkumaan, huomenna aamuvuoro 06–14.",
-      "cooldown": "Venyttely 5–10 min.",
-      "options": [
-        {
-          "label": "Kevennetty",
-          "details": "2 kierrosta tai 15 min liikkuvuus."
-        }
-      ],
-      "note": "Aamuvuoro 06–14. Illalla salibandy 🏒 – lasketaan kovaksi treeniksi.",
-      "salibandy": true
-    },
-    {
-      "date": "2026-11-18",
-      "type": "lepo",
-      "title": "Aamuvuoro 06–14: lepo tai liikkuvuus",
-      "details": "Vuoron jälkeen lepo. Halutessa 20–30 min kävely tai kevyt liikkuvuus. Ei laatua tänään.",
-      "options": [
-        {
-          "label": "Kävely + liikkuvuus",
-          "details": "20–30 min kävely + 10 min liikkuvuus."
-        }
-      ],
-      "note": "Aamuvuoro 06–14. Huomenna iltavuoro, lauantaina 5 km testi – jalat kevyinä. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
-    },
-    {
-      "date": "2026-11-19",
-      "type": "kavely",
-      "title": "Kävely + liikkuvuus ennen iltavuoroa",
-      "details": "Aamulla/aamupäivällä ennen iltavuoroa 14–22: 30–45 min kävely + 10 min liikkuvuus: lonkat, nilkat, rintaranka. Ei juoksua tänään – lauantaina 5 km testi.",
-      "options": [
-        {
-          "label": "Pelkkä lepo",
-          "details": "Jos väsyttää tai aamu on kiireinen: lepo on ok."
-        }
-      ],
-      "note": "Iltavuoro 14–22. Testiä edeltävät päivät kevyinä. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
-    },
-    {
-      "date": "2026-11-20",
-      "type": "kavely",
-      "title": "Testiä edeltävä päivä: kävely tai lepo ennen iltavuoroa",
-      "durationMin": 30,
-      "details": "Aamulla ennen iltavuoroa 14–22: 20–40 min kävely + 10 min liikkuvuus (lonkat, pohkeet, nilkat). Syö normaalisti, juo hyvin, nuku hyvin – huomenna 5 km testi.",
-      "options": [
-        {
-          "label": "Kevyt 3 km + vedot",
-          "distanceKm": 3,
-          "details": "Halutessa 3 km rauhallisesti, syke 115–138 + 3 × 15 s rennot vedot. Ei yhtään enempää."
-        },
-        {
-          "label": "Pelkkä lepo",
-          "details": "Täysi lepo on yhtä hyvä valinta testiä edeltävänä päivänä."
-        }
-      ],
-      "note": "Iltavuoro 14–22. Pitkä lenkki on la 28.11., ei huomenna testin jälkeen."
-    },
     {
       "date": "2026-11-21",
       "type": "juoksu",
