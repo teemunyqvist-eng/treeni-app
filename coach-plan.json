@@ -1,6 +1,6 @@
 {
-  "version": 83,
-  "updatedAt": "2026-12-05T10:21:55+02:00",
+  "version": 84,
+  "updatedAt": "2026-12-05T10:22:43+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -108,6 +108,10 @@
     "2026-12-03": {
       "title": "Kevyt 6 km – vuoron jälkeen, kuri piti",
       "text": "Tehtiin: kevyt 6,01 km, 39:58, keskivauhti 6:39/km aamuvuoron jälkeen. Matka oli tasan kuusi ja avauskilsa 6:48 maltilla; koko lenkki pysyi kevyellä alueella. Vauhti oli hiukan napakampi kuin suunniteltu 6:45, mutta kevyt pysyi kevyenä – just näin, saatana. Eilinen kotipiiri jäi väliin, eikä sitä paikata: ei tuplata tänään eikä huomenna. Korjattavaa: kolmas kilsa 6:29 lähti vähän reippaasti; jos vauhti karkaa, hidasta heti. Huomenna vuoron jälkeen vain 20 min liikkuvuus tai kävely, lauantaina pitkä kevyt 12 km vapaapäivänä. Sitten neljä yövuoroa – pitkä ennen niitä. Suunnitelma pysyy."
+    },
+    "2026-12-05": {
+      "title": "Pitkä kevyt 12 km – tasaista työtä",
+      "text": "12,01 km / 1:27:12, keskivauhti 7:16/km. Juuri näin pitkä kevyt kuuluu juosta: tasainen vauhti alusta loppuun, ei kiristystä, pysyit kevyellä alueella lähes koko matkan. Viikon takaiseen 12,5 km:n pitkään verrattuna vauhti parani vähän samalla rasituksella – kunto nousee. Ainoa moite: km 7–11 tuntuma alkoi hiipiä alueen yläpään yli. Kun rasitus nousee, hidasta heti 10–15 s/km, älä odota. Nyt edessä neljä yövuoroa: uni ensin, ei juoksua öiden välissä, tiistain säbä vain jos jaksaa."
     }
   },
   "done": {
