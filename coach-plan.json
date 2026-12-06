@@ -1,6 +1,6 @@
 {
-  "version": 84,
-  "updatedAt": "2026-12-05T10:22:43+02:00",
+  "version": 85,
+  "updatedAt": "2026-12-06T17:56:05+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -913,7 +913,7 @@
       "title": "Kevyt 5 km, jos palautunut",
       "distanceKm": 5,
       "warmup": "5 min reipas kävely + dynaaminen lämmittely (jalanheilautukset, polvennostot, pakaranavaus, nilkat) ~5 min.",
-      "details": "Jos olo on palautunut yövuoroista: 5 km rauhallisesti ~6:45/km, syke 115–138. Jos väsyttää, korvaa 30–40 min kävelyllä – huomenna on kynnystesti.",
+      "details": "Jos olo on palautunut yövuoroista: 5 km rauhallisesti ~6:45/km, syke 115–138. Jos väsyttää, korvaa 30–40 min kävelyllä – huomenna on kynnys 4 × 7 min.",
       "cooldown": "5 min kävely + venyttely ~10 min: pohkeet, takareidet, etureidet, lonkankoukistajat, pakarat.",
       "options": [
         {
@@ -926,29 +926,29 @@
           "details": "3 km kevyesti."
         }
       ],
-      "note": "Vuorot tulevat kahden viikon pätkissä; 10.12. alkaen vuoro oletettu (ei vahvistettu), kunnes seuraava lista tulee. Valmistautuminen huomiseen 30 min kynnystestiin: tänään vain helppoa. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+      "note": "Vuorot tulevat kahden viikon pätkissä; 10.12. alkaen vuoro oletettu (ei vahvistettu), kunnes seuraava lista tulee. Valmistautuminen huomiseen kynnykseen 4 × 7 min: tänään vain helppoa. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
     },
     {
       "date": "2026-12-12",
       "type": "juoksu",
       "subtype": "tempo",
-      "title": "Kynnystesti: 30 min kynnys",
+      "title": "Kynnys 4 × 7 min",
       "distanceKm": 10,
-      "warmup": "15 min verryttely + 3 rentoa vetoa, sitten yksi 2 min palautus (sen jälkeen testi alkaa).",
-      "details": "Jos olo on palautunut: 15 min verryttely (syke 115–138), 3 rentoa vetoa ja yksi 2 min palautus, 30 min kynnysvauhti 5:15–5:35/km tasaisesti, 10 min loppuverkka. Yhteensä ~10 km.\nTavoite vauhti 5:15–5:35/km, syke vain jälkikäteen seurantaan; ylämäessä tuntuman mukaan, anna vauhdin hidastua; eka kilsa tarkoituksella 5:25–5:30. Kellossa vedolle vauhti-tavoite, ei syke.\nAlmgrenin sääntö: älä ahnehdi. Tuntuma mukavan kova (pystyt puhumaan lyhyitä lauseita). Tämä on joulukuun kynnystesti, ei maksimitesti – tasainen 30 min, ei kiriä lopussa. Jos yövuorojen jälkeen jalat ovat vielä raskaat, valitse kevennetty tai siirrä.",
+      "warmup": "15 min verryttely + 3 rentoa vetoa, sitten yksi 2 min palautus (sen jälkeen 1. veto alkaa).",
+      "details": "Jos olo on palautunut: 15 min verryttely (syke 115–138), 3 rentoa vetoa ja yksi 2 min palautus, 4 × 7 min kynnysvauhti 5:10–5:25/km, palautus 2 min hölkkä tai kävely, 10 min loppuverkka. Yhteensä ~10 km.\nTavoite vauhti 5:10–5:25/km, syke vain jälkikäteen seurantaan; ylämäessä tuntuman mukaan, anna vauhdin hidastua; eka kilsa tarkoituksella 5:20–5:25, viimeinen veto yhtä nopea kuin 1. Kellossa vedoille vauhti-tavoite, ei syke.\nAlmgrenin sääntö: älä ahnehdi. Vedot mukavan kovaa (pystyt puhumaan lyhyitä lauseita). Seuraava askel 5 × 5 min -kynnyksen jälkeen: pidemmät vedot, ei kovempi vauhti. Jos yön jäljiltä jalat ovat vielä raskaat, valitse kevennetty tai siirrä.",
       "cooldown": "10 min hölkkä + venyttely.",
       "options": [
         {
           "label": "Kevennetty",
           "distanceKm": 8,
-          "details": "15 min verryttely, 20 min kynnysvauhti 5:15–5:35/km, 10 min loppuverkka."
+          "details": "3 × 7 min kynnys, sama vauhti 5:10–5:25/km, palautus 2 min."
         },
         {
           "label": "Kävely",
-          "details": "Siirrä testi: 30–40 min kävely tänään, kynnys toisena palautuneena päivänä."
+          "details": "Siirrä kynnys: 30–40 min kävely tänään, kynnys toisena palautuneena päivänä."
         }
       ],
-      "note": "Vuorot tulevat kahden viikon pätkissä; 10.12. alkaen vuoro oletettu (ei vahvistettu), kunnes seuraava lista tulee. Joulukuun 30 min kynnystesti: kaksi päivää viimeisen yön jälkeen. Jos ei ole palautunut, siirrä – älä tee väsyneenä."
+      "note": "Vuorot tulevat kahden viikon pätkissä; 10.12. alkaen vuoro oletettu (ei vahvistettu), kunnes seuraava lista tulee. Kynnys 4 × 7 min: kaksi päivää viimeisen yön jälkeen. Jos ei ole palautunut, siirrä – älä tee väsyneenä."
     },
     {
       "date": "2026-12-13",
