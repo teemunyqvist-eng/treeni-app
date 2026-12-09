@@ -1,6 +1,6 @@
 {
-  "version": 85,
-  "updatedAt": "2026-12-06T17:56:05+02:00",
+  "version": 86,
+  "updatedAt": "2026-12-09T16:26:55+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -450,14 +450,24 @@
         "source": "garmin",
         "id": "g79bea8db0b"
       }
+    ],
+    "2026-12-09": [
+      {
+        "type": "run",
+        "km": 5.01,
+        "min": 33.5,
+        "pace": "6:41",
+        "source": "garmin",
+        "id": "g49913a8ca5"
+      }
     ]
   },
   "kmStats": {
     "since": "2026-10-23",
-    "updatedAt": "2026-12-05T10:21:55+02:00",
+    "updatedAt": "2026-12-09T16:26:55+02:00",
     "complete": true,
-    "totalKm": 135.21,
-    "runs": 17,
+    "totalKm": 140.22,
+    "runs": 18,
     "skiKm": 0,
     "skiMin": 0,
     "skis": 0,
@@ -473,8 +483,8 @@
         "longest": 12.51
       },
       "2026-12": {
-        "km": 18.02,
-        "runs": 2,
+        "km": 23.03,
+        "runs": 3,
         "longest": 12.01
       }
     },
@@ -495,81 +505,11 @@
       "2026-11-28": 12.51,
       "2026-11-29": 5.39,
       "2026-12-03": 6.01,
-      "2026-12-05": 12.01
+      "2026-12-05": 12.01,
+      "2026-12-09": 5.01
     }
   },
   "days": [
-    {
-      "date": "2026-11-21",
-      "type": "juoksu",
-      "subtype": "test",
-      "title": "⏱️ 5 km testi (kuntotesti)",
-      "distanceKm": 8.5,
-      "warmup": "Verkka 15 min hölkkä, syke 115–138 + dynaamiset liikkeet + 3–4 × 20 s rennot vedot (viimeinen lähes testivauhtia).",
-      "details": "5 km all-out TASAVAUHTISESTI: eka kilsa maltilla (ei ylilähtöä), kilsat 2–4 tasaisesti kovaa, viimeinen kilsa kovin. Tasainen reitti tai rata – sama reitti kesäkuun vertailutestissä (la 19.6.2027).\nKellossa: juoksu, väliajat 1 km välein. Vauhti tuntuman mukaan – tämä on lähtötason mittaus, ei tavoitetta.\nYhteensä verkkoineen ~8–9 km. Kirjaa aika päivän muistiinpanoon (jää vain omaan laitteeseen).",
-      "cooldown": "Loppuverkka 10 min kevyt hölkkä + venyttely ~10 min: pohkeet, takareidet, etureidet, lonkankoukistajat, pakarat.",
-      "options": [
-        {
-          "label": "Ei testiä tänään",
-          "distanceKm": 5,
-          "details": "Jos flunssaa, huono yö tai jalat jumissa: kevyt 5 km syke 115–138 ja testi myöhemmin. Väsyneenä testattu tulos ei kerro mitään."
-        }
-      ],
-      "note": "Vapaapäivä. Ensimmäinen kuntotesti – vertailukohta kesäkuun 5 km testille. Tee testi vain jos olo on palautunut ja jalat ovat kunnossa. Lauantai, lapset kotona: testi verkkoineen ~50 min."
-    },
-    {
-      "date": "2026-11-22",
-      "type": "lepo",
-      "title": "Lepo · kevyt 6 km siirretty huomiseen",
-      "details": "Kevyt 6 km siirretty maanantaille 23.11., aamulle ennen iltavuoroa. Tänään lepo.",
-      "note": "Siirretty huomiseen, ei jäänyt väliin. Pitkä kevyt 12,5 km on la 28.11."
-    },
-    {
-      "date": "2026-11-23",
-      "type": "juoksu",
-      "subtype": "easy",
-      "title": "Kevyt 6 km ennen iltavuoroa",
-      "distanceKm": 6,
-      "warmup": "5 min reipas kävely + dynaaminen lämmittely (jalanheilautukset, polvennostot, pakaranavaus, nilkat) ~5 min.",
-      "details": "Aamulla/aamupäivällä ennen iltavuoroa 14–22: 6 km rauhallisesti ~6:45/km tai hitaammin, syke 115–138 – alapäässä. Siirretty eiliseltä. Huomenna kynnys, joten tänään oikeasti kevyt.",
-      "cooldown": "5 min kävely + venyttely ~10 min: pohkeet, takareidet, etureidet, lonkankoukistajat, pakarat.",
-      "options": [
-        {
-          "label": "Kevennetty",
-          "distanceKm": 4,
-          "details": "4 km kevyesti, sama ohje."
-        },
-        {
-          "label": "Kävely",
-          "details": "20–30 min kävely + 10 min liikkuvuus, jos jalat pyytävät lepoa."
-        }
-      ],
-      "note": "Iltavuoro 14–22. Viiden peräkkäisen iltavuoron ensimmäinen; kevyt päivä ennen huomista kynnystä. Kevyt 6 km siirretty su 22.11."
-    },
-    {
-      "date": "2026-11-24",
-      "type": "juoksu",
-      "subtype": "tempo",
-      "title": "Viikon kova: 5 × 5 min kynnys ennen iltavuoroa",
-      "distanceKm": 9,
-      "warmup": "15 min verryttely + 3 rentoa vetoa.",
-      "details": "Aamulla/aamupäivällä ennen iltavuoroa 14–22: 15 min verryttely (syke 115–138), 5 × 5 min kynnysvauhti 5:10–5:30/km, palautus 1 min hölkkä tai kävely, 10 min loppuverkka. Yhteensä ~9 km.\nTavoite vauhti 5:10–5:30/km, syke vain jälkikäteen seurantaan; ylämäessä tuntuman mukaan, anna vauhdin hidastua; eka kilsa tarkoituksella 5:25, 3. vedon oltava yhtä nopea kuin 1. Kellossa vedoille vauhti-tavoite, ei syke.\nAlmgrenin sääntö: älä ahnehdi. Vedot mukavan kovaa (pystyt puhumaan lyhyitä lauseita). Jos syke nousee vedosta toiseen eikä tasaannu, hidasta seuraavaa vetoa – parempi jäädä vähän vajaaksi kuin mennä yli.",
-      "cooldown": "10 min hölkkä + venyttely.",
-      "options": [
-        {
-          "label": "Kevennetty",
-          "distanceKm": 7,
-          "details": "4 × 5 min kynnys."
-        },
-        {
-          "label": "Kovennettu",
-          "distanceKm": 10,
-          "details": "6 × 5 min kynnys."
-        }
-      ],
-      "note": "Kuormitusviikko 2/3. Iltavuoro 14–22 – viikon tärkein treeni. Säbä jää väliin (iltavuoro 14–22).",
-      "salibandy": false
-    },
     {
       "date": "2026-11-25",
       "type": "koti",
