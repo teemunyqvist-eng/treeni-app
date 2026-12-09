@@ -1,6 +1,6 @@
 {
-  "version": 86,
-  "updatedAt": "2026-12-09T16:26:55+02:00",
+  "version": 87,
+  "updatedAt": "2026-12-09T16:28:00+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -112,6 +112,10 @@
     "2026-12-05": {
       "title": "Pitkä kevyt 12 km – tasaista työtä",
       "text": "12,01 km / 1:27:12, keskivauhti 7:16/km. Juuri näin pitkä kevyt kuuluu juosta: tasainen vauhti alusta loppuun, ei kiristystä, pysyit kevyellä alueella lähes koko matkan. Viikon takaiseen 12,5 km:n pitkään verrattuna vauhti parani vähän samalla rasituksella – kunto nousee. Ainoa moite: km 7–11 tuntuma alkoi hiipiä alueen yläpään yli. Kun rasitus nousee, hidasta heti 10–15 s/km, älä odota. Nyt edessä neljä yövuoroa: uni ensin, ei juoksua öiden välissä, tiistain säbä vain jos jaksaa."
+    },
+    "2026-12-09": {
+      "title": "Ylimääräinen kevyt 5 km – kuri piti",
+      "text": "5,01 km / 33:28, keskivauhti 6:41/km mäkisellä reitillä. Suunnitelmassa oli lepo, mutta tämä meni oikein: pysyit kevyellä alueella koko lenkin, ja ensimmäinen kilometri lähti rauhassa 6:45. Nopein km 6:13 tuli alamäkeen, ja se on ok. Viimeinen ylämäkikilometri 7:19 nousi kevyen alueen ylärajalle. Seuraavalla kerralla hidasta ylämäessä enemmän tai kävele pari askelta. Älä tee tästä tapaa: lepopäivä yövuoron alla on lepopäivä. Huomenna yövuoron jälkeen nukut ja kävelet, perjantaina kevyt 5 km vain jos olet palautunut, ja lauantain kynnys on tämän viikon tärkein treeni."
     }
   },
   "done": {
