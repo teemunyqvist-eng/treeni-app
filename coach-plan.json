@@ -1,6 +1,6 @@
 {
-  "version": 87,
-  "updatedAt": "2026-12-09T16:28:00+02:00",
+  "version": 88,
+  "updatedAt": "2026-12-10T13:36:47+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -848,7 +848,7 @@
           "details": "Nuku ja tee vain illan venyttely."
         }
       ],
-      "note": "Vuorot tulevat kahden viikon pätkissä; 10.12. alkaen vuoro oletettu (ei vahvistettu), kunnes seuraava lista tulee. Palautumispäivä neljän yön jälkeen. Ei kovaa tänään."
+      "note": "Vapaapäivä, vahvistettu. Palautumispäivä neljän yön jälkeen. Ei kovaa tänään."
     },
     {
       "date": "2026-12-11",
@@ -857,7 +857,7 @@
       "title": "Kevyt 5 km, jos palautunut",
       "distanceKm": 5,
       "warmup": "5 min reipas kävely + dynaaminen lämmittely (jalanheilautukset, polvennostot, pakaranavaus, nilkat) ~5 min.",
-      "details": "Jos olo on palautunut yövuoroista: 5 km rauhallisesti ~6:45/km, syke 115–138. Jos väsyttää, korvaa 30–40 min kävelyllä – huomenna on kynnys 4 × 7 min.",
+      "details": "Jos olo on palautunut yövuoroista: 5 km rauhallisesti ~6:45/km, syke 115–138, kadenssi 168–170. Jos väsyttää, korvaa 30–40 min kävelyllä – huomenna on kynnys 4 × 7 min.",
       "cooldown": "5 min kävely + venyttely ~10 min: pohkeet, takareidet, etureidet, lonkankoukistajat, pakarat.",
       "options": [
         {
@@ -870,7 +870,7 @@
           "details": "3 km kevyesti."
         }
       ],
-      "note": "Vuorot tulevat kahden viikon pätkissä; 10.12. alkaen vuoro oletettu (ei vahvistettu), kunnes seuraava lista tulee. Valmistautuminen huomiseen kynnykseen 4 × 7 min: tänään vain helppoa. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+      "note": "Vapaapäivä. Valmistautuminen huomiseen kynnykseen 4 × 7 min: tänään vain helppoa. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
     },
     {
       "date": "2026-12-12",
@@ -892,7 +892,7 @@
           "details": "Siirrä kynnys: 30–40 min kävely tänään, kynnys toisena palautuneena päivänä."
         }
       ],
-      "note": "Vuorot tulevat kahden viikon pätkissä; 10.12. alkaen vuoro oletettu (ei vahvistettu), kunnes seuraava lista tulee. Kynnys 4 × 7 min: kaksi päivää viimeisen yön jälkeen. Jos ei ole palautunut, siirrä – älä tee väsyneenä."
+      "note": "Vapaapäivä. Kynnys 4 × 7 min pysyy. Jos ei ole palautunut, siirrä – älä tee väsyneenä."
     },
     {
       "date": "2026-12-13",
@@ -901,7 +901,7 @@
       "title": "Kevyt 8 km (kevennetty pitkä)",
       "distanceKm": 8,
       "warmup": "5 min reipas kävely + dynaaminen lämmittely (jalanheilautukset, polvennostot, pakaranavaus, nilkat) ~5 min.",
-      "details": "Eilisen kynnyksen jälkeen: 8 km rauhallisesti ~6:45/km, syke 115–138. Ei kiristystä.",
+      "details": "Eilisen kynnyksen jälkeen: 8 km rauhallisesti ~6:45/km, syke 115–138, kadenssi 168–170. Ei kiristystä.",
       "cooldown": "5 min kävely + venyttely ~10 min: pohkeet, takareidet, etureidet, lonkankoukistajat, pakarat.",
       "options": [
         {
@@ -914,7 +914,279 @@
           "details": "30–40 min kävely, jos kynnys vielä painaa."
         }
       ],
-      "note": "Vuorot tulevat kahden viikon pätkissä; 10.12. alkaen vuoro oletettu (ei vahvistettu), kunnes seuraava lista tulee. Helppo palauttava, ei toista kovaa päivää. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+      "note": "Vapaapäivä. Helppo palauttava, ei toista kovaa päivää. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "lihashuolto",
+      "title": "Aamuvuoro: liikkuvuus 20 min",
+      "details": "Vuoron 06–14 jälkeen 20 min liikkuvuus (lonkat, pakarat, takareidet, pohkeet, rintaranka) tai 20–30 min kävely. Ei juoksua.",
+      "options": [
+        {
+          "label": "Pelkkä lepo",
+          "details": "Illan venyttely riittää."
+        }
+      ],
+      "note": "Aamuvuoro 06–14. Kevyt päivä eilisen kevyen 8 km jälkeen. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-15",
+      "type": "lihashuolto",
+      "title": "Aamuvuoro: liikkuvuus, ei säbää",
+      "details": "Vuoron jälkeen 20 min liikkuvuus tai lyhyt kävely. Tiistaina ei salibandyä.",
+      "salibandy": false,
+      "options": [
+        {
+          "label": "Pelkkä lepo",
+          "details": "Illan venyttely riittää."
+        }
+      ],
+      "note": "Aamuvuoro 06–14. Säbä jää väliin. Seuraava säbä on ti 29.12. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "juoksu",
+      "subtype": "easy",
+      "title": "Kevyt 6 km aamuvuoron jälkeen",
+      "distanceKm": 6,
+      "warmup": "5 min reipas kävely + dynaaminen lämmittely (jalanheilautukset, polvennostot, pakaranavaus, nilkat) ~5 min.",
+      "details": "Aamuvuoron 06–14 jälkeen: 6 km rauhallisesti ~6:45/km, syke 115–138, kadenssi 168–170. Ei kiristystä.",
+      "cooldown": "5 min kävely + venyttely ~10 min: pohkeet, takareidet, etureidet, lonkankoukistajat, pakarat.",
+      "options": [
+        {
+          "label": "Kevennetty",
+          "distanceKm": 4,
+          "details": "4 km kevyesti, sama ohje."
+        },
+        {
+          "label": "Kävely",
+          "details": "30–40 min kävely, jos jalat pyytävät lepoa."
+        }
+      ],
+      "note": "Aamuvuoro 06–14, kolmen aamuvuoron viimeinen. Helppo lenkki. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-17",
+      "type": "lihashuolto",
+      "title": "Vapaa: liikkuvuus 20 min tai kävely",
+      "details": "20 min liikkuvuus (lonkat, pakarat, takareidet, pohkeet, rintaranka) tai 30–40 min kävely. Ei juoksua.",
+      "options": [
+        {
+          "label": "Pelkkä lepo",
+          "details": "Illan venyttely riittää."
+        }
+      ],
+      "note": "Vapaapäivä. Lepo eilisen kevyen jälkeen. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-18",
+      "type": "juoksu",
+      "subtype": "easy",
+      "title": "Kevyt 6 km",
+      "distanceKm": 6,
+      "warmup": "5 min reipas kävely + dynaaminen lämmittely (jalanheilautukset, polvennostot, pakaranavaus, nilkat) ~5 min.",
+      "details": "Vapaapäivä: 6 km rauhallisesti ~6:45/km, syke 115–138, kadenssi 168–170. Tasainen, ei kiristystä – huomenna pitkä.",
+      "cooldown": "5 min kävely + venyttely ~10 min: pohkeet, takareidet, etureidet, lonkankoukistajat, pakarat.",
+      "options": [
+        {
+          "label": "Kevennetty",
+          "distanceKm": 4,
+          "details": "4 km kevyesti, sama ohje."
+        }
+      ],
+      "note": "Vapaapäivä. Helppo ennen huomista pitkää. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-19",
+      "type": "juoksu",
+      "subtype": "long",
+      "title": "Pitkä kevyt 13 km",
+      "distanceKm": 13,
+      "warmup": "5 min reipas kävely + dynaaminen lämmittely (jalanheilautukset, polvennostot, pakaranavaus, nilkat) ~5 min.",
+      "details": "Vapaapäivä: 13 km kevyesti ~6:45/km tai hitaammin, syke 115–138 – pitkällä yläpää ok. Kadenssi 168–170. Tasainen vauhti, vettä mukaan. Ei kiristystä lopussa.",
+      "cooldown": "5 min kävely + venyttely ~10 min: pohkeet, takareidet, etureidet, lonkankoukistajat, pakarat.",
+      "options": [
+        {
+          "label": "Kevennetty",
+          "distanceKm": 11,
+          "details": "11 km kevyesti, sama ohje."
+        },
+        {
+          "label": "Kovennettu",
+          "distanceKm": 14,
+          "details": "14 km kevyesti, vain jos olo on kevyt."
+        }
+      ],
+      "note": "Vapaapäivä. Pitkä vapaille. Maltillinen nosto 12 km:stä. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-20",
+      "type": "lihashuolto",
+      "title": "Vapaa: liikkuvuus pitkän jälkeen",
+      "details": "20 min liikkuvuus tai 20–30 min kävely. Ei juoksua pitkän jälkeen.",
+      "options": [
+        {
+          "label": "Pelkkä lepo",
+          "details": "Illan venyttely riittää."
+        }
+      ],
+      "note": "Vapaapäivä. Palautuminen pitkän jälkeen. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-21",
+      "type": "lihashuolto",
+      "title": "Aamuvuoro: liikkuvuus 20 min",
+      "details": "Vuoron 06–14 jälkeen 20 min liikkuvuus tai lyhyt kävely. Ei juoksua.",
+      "options": [
+        {
+          "label": "Pelkkä lepo",
+          "details": "Illan venyttely riittää."
+        }
+      ],
+      "note": "Aamuvuoro 06–14. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-22",
+      "type": "juoksu",
+      "subtype": "easy",
+      "title": "Kevyt 6 km aamuvuoron jälkeen",
+      "distanceKm": 6,
+      "warmup": "5 min reipas kävely + dynaaminen lämmittely (jalanheilautukset, polvennostot, pakaranavaus, nilkat) ~5 min.",
+      "details": "Aamuvuoron 06–14 jälkeen: 6 km rauhallisesti ~6:45/km, syke 115–138, kadenssi 168–170. Tiistaina ei salibandyä. Huomenna kynnys, joten tänään oikeasti kevyt.",
+      "cooldown": "5 min kävely + venyttely ~10 min: pohkeet, takareidet, etureidet, lonkankoukistajat, pakarat.",
+      "salibandy": false,
+      "options": [
+        {
+          "label": "Kevennetty",
+          "distanceKm": 4,
+          "details": "4 km kevyesti, sama ohje."
+        }
+      ],
+      "note": "Aamuvuoro 06–14. Säbä jää väliin. Helppo ennen huomista kynnystä. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-23",
+      "type": "juoksu",
+      "subtype": "tempo",
+      "title": "Kynnys 3 × 10 min",
+      "distanceKm": 10,
+      "warmup": "15 min verryttely + 3 rentoa vetoa, sitten yksi 2 min palautus (sen jälkeen 1. veto alkaa).",
+      "details": "Aamuvuoron 06–14 jälkeen, iltapäivällä: 15 min verryttely (syke 115–138), 3 rentoa vetoa ja yksi 2 min palautus, 3 × 10 min kynnysvauhti 5:10–5:25/km, palautus 2 min hölkkä tai kävely, 10 min loppuverkka. Yhteensä ~10 km.\nTavoite vauhti 5:10–5:25/km, syke vain jälkikäteen seurantaan; ylämäessä tuntuman mukaan. Kellossa vedoille vauhti-tavoite, ei syke.\nPidemmät vedot kuin 12.12. 4 × 7 min, ei kovempi vauhti. Jos jalat ovat raskaat, valitse kevennetty tai siirrä.",
+      "cooldown": "10 min hölkkä + venyttely.",
+      "options": [
+        {
+          "label": "Kevennetty",
+          "distanceKm": 8,
+          "details": "2 × 10 min kynnys, sama vauhti 5:10–5:25/km, palautus 2 min."
+        },
+        {
+          "label": "Kävely",
+          "details": "Siirrä kynnys: 30–40 min kävely, kynnys toisena palautuneena päivänä."
+        }
+      ],
+      "note": "Aamuvuoro 06–14. Viikon kova. Seuraavana päivänä jouluaatto, kevyt."
+    },
+    {
+      "date": "2026-12-24",
+      "type": "kavely",
+      "title": "Jouluaatto: kevyt kävely tai liikkuvuus",
+      "details": "20–40 min rauhallinen kävely + 10 min liikkuvuus. Ei juoksua eikä kovaa eilisen kynnyksen jälkeen.",
+      "options": [
+        {
+          "label": "Pelkkä lepo",
+          "details": "Illan venyttely riittää."
+        }
+      ],
+      "note": "Juhlapyhä, vapaa. Palautuminen kynnyksen jälkeen."
+    },
+    {
+      "date": "2026-12-25",
+      "type": "lepo",
+      "title": "Joulupäivä: lepo tai lyhyt kävely",
+      "details": "Lepo. Halutessa 20 min kävely ja illan venyttely. Ei juoksua.",
+      "note": "Juhlapyhä, vapaa."
+    },
+    {
+      "date": "2026-12-26",
+      "type": "lihashuolto",
+      "title": "Tapaninpäivä: liikkuvuus tai kävely",
+      "details": "20 min liikkuvuus tai 20–40 min kävely. Ei juoksua – huomenna pitkä vapaa.",
+      "options": [
+        {
+          "label": "Pelkkä lepo",
+          "details": "Illan venyttely riittää."
+        }
+      ],
+      "note": "Juhlapyhä, vapaa. Jalat lepäävät ennen huomista pitkää. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-27",
+      "type": "juoksu",
+      "subtype": "long",
+      "title": "Pitkä kevyt 14 km",
+      "distanceKm": 14,
+      "warmup": "5 min reipas kävely + dynaaminen lämmittely (jalanheilautukset, polvennostot, pakaranavaus, nilkat) ~5 min.",
+      "details": "Vapaapäivä: 14 km kevyesti ~6:45/km tai hitaammin, syke 115–138 – pitkällä yläpää ok. Kadenssi 168–170. Tasainen vauhti, vettä mukaan. Ei kiristystä lopussa.",
+      "cooldown": "5 min kävely + venyttely ~10 min: pohkeet, takareidet, etureidet, lonkankoukistajat, pakarat.",
+      "options": [
+        {
+          "label": "Kevennetty",
+          "distanceKm": 12,
+          "details": "12 km kevyesti, sama ohje."
+        }
+      ],
+      "note": "Vapaapäivä, vahvistettu. Pitkä vapaille. Maltillinen nosto lauantain 13 km:stä. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-28",
+      "type": "lihashuolto",
+      "title": "Liikkuvuus 20 min (alustava)",
+      "details": "20 min liikkuvuus tai 20–30 min kävely. Ei kovaa ennen huomista säbää.",
+      "options": [
+        {
+          "label": "Pelkkä lepo",
+          "details": "Illan venyttely riittää."
+        }
+      ],
+      "note": "Alustava: 28.12. alkavan viikon vuoro ei ole vahvistettu. Päivitetään, kun lista tulee. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-29",
+      "type": "kavely",
+      "title": "Kevyt päivä, illalla salibandy",
+      "details": "Päivällä enintään 20–30 min kävely + 10 min liikkuvuus, ei juoksua. Illalla salibandy.",
+      "salibandy": false,
+      "note": "Alustava: vuoro ei ole vahvistettu. Illalla salibandy – viikon kova. Säbä jää väliin, jos vuoro estää."
+    },
+    {
+      "date": "2026-12-30",
+      "type": "juoksu",
+      "subtype": "easy",
+      "title": "Kevyt 5 km säbän jälkeen",
+      "distanceKm": 5,
+      "warmup": "5 min reipas kävely + dynaaminen lämmittely (jalanheilautukset, polvennostot, pakaranavaus, nilkat) ~5 min.",
+      "details": "Eilisen säbän jälkeen: 5 km rauhallisesti ~6:45/km, syke 115–138, kadenssi 168–170. Ei kiristystä. Jos jalat ovat raskaat, kävely riittää.",
+      "cooldown": "5 min kävely + venyttely ~10 min: pohkeet, takareidet, etureidet, lonkankoukistajat, pakarat.",
+      "options": [
+        {
+          "label": "Kävely",
+          "details": "30–40 min kävely, jos säbä painaa."
+        }
+      ],
+      "note": "Alustava: vuoro ei ole vahvistettu. Helppo palauttava, ei toista kovaa päivää. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
+    },
+    {
+      "date": "2026-12-31",
+      "type": "lihashuolto",
+      "title": "Liikkuvuus 20 min (alustava)",
+      "details": "20 min liikkuvuus tai lyhyt kävely. Ei juoksua.",
+      "options": [
+        {
+          "label": "Pelkkä lepo",
+          "details": "Illan venyttely riittää."
+        }
+      ],
+      "note": "Alustava: 28.12. alkavan viikon vuoro ei ole vahvistettu. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
     }
   ]
 }
