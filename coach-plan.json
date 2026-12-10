@@ -1,6 +1,6 @@
 {
-  "version": 88,
-  "updatedAt": "2026-12-10T13:36:47+02:00",
+  "version": 89,
+  "updatedAt": "2026-12-10T13:37:36+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -1155,8 +1155,8 @@
       "type": "kavely",
       "title": "Kevyt päivä, illalla salibandy",
       "details": "Päivällä enintään 20–30 min kävely + 10 min liikkuvuus, ei juoksua. Illalla salibandy.",
-      "salibandy": false,
-      "note": "Alustava: vuoro ei ole vahvistettu. Illalla salibandy – viikon kova. Säbä jää väliin, jos vuoro estää."
+      "salibandy": true,
+      "note": "Alustava: 28.12. alkavan viikon vuoro ei ole vahvistettu. Illalla salibandy – viikon kova."
     },
     {
       "date": "2026-12-30",
