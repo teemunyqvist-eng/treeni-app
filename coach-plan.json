@@ -1,6 +1,6 @@
 {
-  "version": 89,
-  "updatedAt": "2026-12-10T13:37:36+02:00",
+  "version": 90,
+  "updatedAt": "2026-12-12T08:44:24+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -515,100 +515,6 @@
   },
   "days": [
     {
-      "date": "2026-11-25",
-      "type": "koti",
-      "title": "Kotikuntopiiri ~30 min ennen iltavuoroa",
-      "durationMin": 30,
-      "warmup": "5 min: kävely paikallaan, käsien pyöritykset, kyykyt ilman painoa.",
-      "details": "3 kierrosta:\n• Leuanveto 3–5\n• Punnerrus 12–15\n• Käsipainosoutu 10 / puoli\n• Askelkyykky tai step-up 10 / jalka\n• Kuminauha face pull 15\n• Ab wheel 8–10, lyhyt liike\n• Lankku 40 s\nLepo kierrosten välissä 1–2 min.",
-      "cooldown": "Venyttely 5–10 min.",
-      "circuit": {
-        "rounds": 3,
-        "rest": "1–2 min kierrosten välissä",
-        "exercises": [
-          {
-            "key": "pull_up",
-            "ex": "pullup",
-            "name": "Leuanveto",
-            "dose": "3–5"
-          },
-          {
-            "key": "push_up",
-            "ex": "push_up",
-            "name": "Punnerrus",
-            "dose": "12–15"
-          },
-          {
-            "key": "row",
-            "ex": "bent_over_row",
-            "name": "Käsipainosoutu",
-            "dose": "10 / puoli"
-          },
-          {
-            "key": "lunge",
-            "ex": "lunge",
-            "name": "Askelkyykky tai step-up",
-            "dose": "10 / jalka"
-          },
-          {
-            "key": "face_pull",
-            "ex": "band_row",
-            "name": "Kuminauha face pull",
-            "dose": "15"
-          },
-          {
-            "key": "ab_wheel",
-            "ex": "ab_wheel",
-            "name": "Ab wheel",
-            "dose": "8–10, lyhyt liike"
-          },
-          {
-            "key": "plank",
-            "ex": "plank",
-            "name": "Lankku",
-            "dose": "40 s"
-          }
-        ]
-      },
-      "options": [
-        {
-          "label": "Kevennetty",
-          "details": "2 kierrosta."
-        },
-        {
-          "label": "Kävely",
-          "details": "30–40 min reipas kävely."
-        }
-      ],
-      "note": "Iltavuoro 14–22. Kotitreeni aamulla; jalat lepäävät eilisestä kynnyksestä."
-    },
-    {
-      "date": "2026-11-26",
-      "type": "kavely",
-      "title": "Kävely tai liikkuvuus ennen iltavuoroa",
-      "details": "Aamulla ennen iltavuoroa 14–22: 20–30 min kävely + 10 min liikkuvuus. Ei pitkää tänään.",
-      "options": [
-        {
-          "label": "Pelkkä lepo",
-          "details": "Jos väsyttää: lepo on ok."
-        }
-      ],
-      "note": "Iltavuoro 14–22. Pitkä kevyt 12,5 km on siirretty lauantaille 28.11."
-    },
-    {
-      "date": "2026-11-27",
-      "type": "lihashuolto",
-      "title": "Liikkuvuus ennen iltavuoroa",
-      "details": "Aamulla ennen iltavuoroa 14–22: 15–20 min liikkuvuus (lonkat, pohkeet, takareidet, nilkat). Halutessa lyhyt kävely. Ei juoksua – huomenna pitkä.",
-      "options": [
-        {
-          "label": "Kävely + liikkuvuus",
-          "details": "20–30 min kävely + 10 min liikkuvuus."
-        }
-      ],
-      "note": "Iltavuoro 14–22. Viiden iltavuoron viimeinen; huomenna vapaalla pitkä lenkki. · Pohjeosio: yhden jalan pohjenousot 2 × 12–15 hitaasti (heikompi puoli ensin). · Oikean puolen liikkuvuus ja vahvistus: takareisi (hihna) + liukuliike illalla; lantionnostot samoina päivinä."
-    },
-    {
       "date": "2026-11-28",
       "type": "juoksu",
       "subtype": "long",
@@ -874,25 +780,11 @@
     },
     {
       "date": "2026-12-12",
-      "type": "juoksu",
-      "subtype": "tempo",
-      "title": "Kynnys 4 × 7 min",
-      "distanceKm": 10,
-      "warmup": "15 min verryttely + 3 rentoa vetoa, sitten yksi 2 min palautus (sen jälkeen 1. veto alkaa).",
-      "details": "Jos olo on palautunut: 15 min verryttely (syke 115–138), 3 rentoa vetoa ja yksi 2 min palautus, 4 × 7 min kynnysvauhti 5:10–5:25/km, palautus 2 min hölkkä tai kävely, 10 min loppuverkka. Yhteensä ~10 km.\nTavoite vauhti 5:10–5:25/km, syke vain jälkikäteen seurantaan; ylämäessä tuntuman mukaan, anna vauhdin hidastua; eka kilsa tarkoituksella 5:20–5:25, viimeinen veto yhtä nopea kuin 1. Kellossa vedoille vauhti-tavoite, ei syke.\nAlmgrenin sääntö: älä ahnehdi. Vedot mukavan kovaa (pystyt puhumaan lyhyitä lauseita). Seuraava askel 5 × 5 min -kynnyksen jälkeen: pidemmät vedot, ei kovempi vauhti. Jos yön jäljiltä jalat ovat vielä raskaat, valitse kevennetty tai siirrä.",
-      "cooldown": "10 min hölkkä + venyttely.",
-      "options": [
-        {
-          "label": "Kevennetty",
-          "distanceKm": 8,
-          "details": "3 × 7 min kynnys, sama vauhti 5:10–5:25/km, palautus 2 min."
-        },
-        {
-          "label": "Kävely",
-          "details": "Siirrä kynnys: 30–40 min kävely tänään, kynnys toisena palautuneena päivänä."
-        }
-      ],
-      "note": "Vapaapäivä. Kynnys 4 × 7 min pysyy. Jos ei ole palautunut, siirrä – älä tee väsyneenä."
+      "type": "kavely",
+      "title": "Kävely 30–40 min (kynnys siirretty)",
+      "durationMin": 40,
+      "details": "Kynnys 4 × 7 min siirretty: yöllä 11.12. uni 4h07 (score 32), HRV 29 (UNBALANCED), leposyke 56 ja Body Battery max 21. Tänään 30–40 min reipas kävely ulkona, syke alle 120. Ruokaa, vettä ja aikaisin nukkumaan. Kynnys tehdään palautuneena päivänä ensi viikolla.",
+      "note": "Vapaapäivä. Kevennetty palautumisen takia, ei laiskuutta."
     },
     {
       "date": "2026-12-13",
