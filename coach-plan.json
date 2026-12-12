@@ -1,6 +1,6 @@
 {
-  "version": 90,
-  "updatedAt": "2026-12-12T08:44:24+02:00",
+  "version": 91,
+  "updatedAt": "2026-12-12T08:45:06+02:00",
   "flags": {
     "shoulderRehab": false
   },
@@ -783,7 +783,7 @@
       "type": "kavely",
       "title": "Kävely 30–40 min (kynnys siirretty)",
       "durationMin": 40,
-      "details": "Kynnys 4 × 7 min siirretty: yöllä 11.12. uni 4h07 (score 32), HRV 29 (UNBALANCED), leposyke 56 ja Body Battery max 21. Tänään 30–40 min reipas kävely ulkona, syke alle 120. Ruokaa, vettä ja aikaisin nukkumaan. Kynnys tehdään palautuneena päivänä ensi viikolla.",
+      "details": "Kynnys 4 × 7 min siirretty palautumisen takia. Tänään 30–40 min reipas kävely ulkona, rauhallisesti. Ruokaa, vettä ja aikaisin nukkumaan. Kynnys tehdään palautuneena päivänä ensi viikolla.",
       "note": "Vapaapäivä. Kevennetty palautumisen takia, ei laiskuutta."
     },
     {
